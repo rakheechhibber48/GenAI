@@ -1,0 +1,63 @@
+𝐅𝐨𝐥𝐥𝐨𝐰 𝐭𝐡𝐢𝐬 𝐫𝐨𝐚𝐝𝐦𝐚𝐩 𝐬𝐭𝐞𝐩 𝐛𝐲 𝐬𝐭𝐞𝐩:
+
+𝐁𝐞𝐠𝐢𝐧𝐧𝐞𝐫 𝐋𝐞𝐯𝐞𝐥 (𝐒𝐭𝐚𝐫𝐭 𝐇𝐞𝐫𝐞)
+
+1. ML for Beginners
+A 12-week course with lessons + quizzes to learn Machine Learning basics.
+https://lnkd.in/gsSDyGaf
+
+2. AI for Beginners
+Simple and clear lessons on computer vision, NLP, and deep learning.
+https://lnkd.in/gFK2M_Wi
+
+3. Neural Networks: Zero to Hero
+Andrej Karpathy’s tutorials to understand how neural networks work from scratch.
+https://lnkd.in/gnA7pdeP
+
+---
+
+𝐈𝐧𝐭𝐞𝐫𝐦𝐞𝐝𝐢𝐚𝐭𝐞 𝐋𝐞𝐯𝐞𝐥 (𝐃𝐞𝐞𝐩𝐞𝐧 𝐘𝐨𝐮𝐫 𝐒𝐤𝐢𝐥𝐥𝐬)
+
+4. Build a Large Language Model from Scratch
+Learn how LLMs (like ChatGPT) are built, trained, and fine-tuned.
+https://lnkd.in/gCB6epgv
+
+5. Hands-On Large Language Models
+Notebooks covering everything from intro to LLMs to advanced fine-tuning.
+https://lnkd.in/gpvPemeG
+
+6. Prompt Engineering Guide
+Master prompt engineering with guides, research papers, and notebooks.
+https://lnkd.in/gDt3Sknr
+
+---
+
+𝐀𝐝𝐯𝐚𝐧𝐜𝐞𝐝 𝐋𝐞𝐯𝐞𝐥 (𝐁𝐮𝐢𝐥𝐝 𝐑𝐞𝐚𝐥 𝐀𝐈 𝐒𝐲𝐬𝐭𝐞𝐦𝐬)
+
+7. AI Agents for Beginners
+Step-by-step lessons to start building AI Agents.
+https://lnkd.in/gVm5gmv7
+
+8. GenAI Agents
+From basic to advanced agent techniques with hands-on code.
+https://lnkd.in/gaiZgzpA
+
+9. LLM Course
+Roadmaps + Colab notebooks covering the entire lifecycle of LLM apps.
+https://lnkd.in/gUPJmWNM
+
+10. Awesome LLM
+A massive curated list of LLM tools, research, and frameworks.
+https://lnkd.in/g_khE7Er
+
+---
+
+𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 & 𝐒𝐜𝐚𝐥𝐢𝐧𝐠 (𝐈𝐧𝐝𝐮𝐬𝐭𝐫𝐲-𝐑𝐞𝐚𝐝𝐲)
+
+11. Designing Machine Learning Systems
+Summaries and resources from the popular book a must for system design.
+https://lnkd.in/g26KNXfb
+
+12. Neural Network Intelligence (NNI)
+Automates hyperparameter tuning and model optimization.
+https://lnkd.in/gtTYRVbC
